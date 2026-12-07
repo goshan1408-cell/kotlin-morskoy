@@ -8,6 +8,7 @@ fun printBothFields(player: Player, enemy: Player) {
     println()
 
     for (r in 0..9) {
+        
         print("$r  ")
         for (c in 0..9) print("${player.field[r][c]} ")
 
